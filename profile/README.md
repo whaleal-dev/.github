@@ -1,7 +1,8 @@
 # Whaleal
 
-> 把已经流失的订单找回来，再让每一条消息真正发出去。
-> 一边做 Shopify 弃购挽回，一边把短信 / 邮件 / WhatsApp 收发做扎实 —— 用的都是**你自己的供应商账号**。
+> **Whaleal — keep the customers you have already paid for**
+>
+> 留住你已经付费获取的客户：Whaleal Cart 把放弃付款的 Shopify 结算找回成交；Whaleal Platform 用**你自己的**短信 / 邮件 / WhatsApp 账号持续触达，让每一条消息真正发出去。
 > 同时维护一组开源 Java SDK，让发短信、接大模型、同步数据这类事情回归简单。
 
 官网：https://www.whaleal.com
