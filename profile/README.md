@@ -54,17 +54,22 @@
 | 服务 | 地址 | 说明 |
 |------|------|------|
 | 官网 | https://www.whaleal.com | 品牌与产品入口 |
-| 文档中心 | https://docs.whaleal.com | 技术文档中心，子项目文档自动按 projectname 路径聚合 |
+| 文档中心 | https://docs.whaleal.com | 技术文档中心（独立文档站，覆盖平台 / Messaging / Cart） |
 | Whaleal Cart | https://cart.whaleal.com | 弃购挽回与结账事件 |
 | Whaleal Messaging | https://console.whaleal.com | 三通道连接、发送、回执与消息日志 |
+| 开放 API | https://api.whaleal.com/open/v1/ | 用 `sk_` key 调用发送、用量等接口 |
+| 品牌短链 | https://go.whaleal.com | 自建短链、二维码与点击统计 |
 | Whaleal Support | https://support.whaleal.com | 工单与知识库（Beta） |
 | 账户管理端 | https://account.whaleal.com | 用户与权限管理后台 |
 
 > `whaleal.com` 会 301 到 `www.whaleal.com`，两个地址都能用。
+> `api.whaleal.com`、`idp.whaleal.com`、`webhook.whaleal.com` 是服务端点（无首页），
+> 直接访问根路径返回 404 属正常。
 
 ## 文档中心
 
-各子项目文档会自动聚合到 `docs.whaleal.com`，路径使用 projectname：
+主文档在 https://docs.whaleal.com（独立文档站）。
+各开源 SDK 另有独立文档，通过 GitHub Pages 挂在 `docs.whaleal.com` 的子路径下：
 
 - https://docs.whaleal.com/quick-sms/
 - https://docs.whaleal.com/aihub/
