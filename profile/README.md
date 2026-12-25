@@ -45,8 +45,8 @@
 |------|------|
 | [quick-sms](https://github.com/whaleal-dev/quick-sms) | 多供应商短信聚合 SDK：统一 API 完成发信、回执与上行 |
 | [aihub](https://github.com/whaleal-dev/aihub) | 面向 JDK 8+ 的 Java 大模型客户端，统一各厂商 HTTP / SSE API |
-| [mongo-sync](https://github.com/whaleal-dev/mongo-sync) | MongoDB 文档同步 SDK：全量 + 增量、DDL 跟随与数据校验 |
-| [rds-sync](https://github.com/whaleal-dev/rds-sync) | 关系型数据库同步 SDK：MySQL / Oracle / PostgreSQL 全量与增量 |
+| [mongo-sync](https://github.com/whaleal-dev/mongo-sync) | MongoDB 数据同步工具：全量 + 增量、DDL 跟随与数据校验 |
+| [rds-sync](https://github.com/whaleal-dev/rds-sync) | 关系型数据库同步工具：MySQL / Oracle / PostgreSQL 全量与增量 |
 | [alpha4j](https://github.com/whaleal-dev/alpha4j) | 纯 Java 实现的 Stocks Alpha SDK（Qlib / WorldQuant Alpha101 系） |
 
 ## 线上服务
