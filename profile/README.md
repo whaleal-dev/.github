@@ -35,6 +35,4 @@
 | Whaleal Support | https://support.whaleal.com |
 | 账户管理端 | https://account.whaleal.com |
 
-SDK 文档：https://docs.whaleal.com/quick-sms/ · https://docs.whaleal.com/aihub/
-
 欢迎 Issue / PR（各仓见 `CONTRIBUTING.md`）；联系：support@mail.whaleal.com
